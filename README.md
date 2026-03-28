@@ -177,6 +177,7 @@ ai_copilot_project/
 ## 8. Dashboard Design
 
 ### Page 1 — Runtime Overview
+![Runtime Overview](report/01_runtime_overview.png)
 
 This page focuses on high-level health metrics of the copilot:
 
@@ -191,7 +192,7 @@ This page focuses on high-level health metrics of the copilot:
 - daily query trend
 
 ### Page 2 — Capability Diagnosis
-
+![Capability Diagnosis](report/02_capability_diagnosis.png)
 This page diagnoses where the copilot performs well and where it struggles:
 
 - success rate by SQL complexity
@@ -200,7 +201,7 @@ This page diagnoses where the copilot performs well and where it struggles:
 - failed query cases
 
 ### Page 3 — Optimization & Root Cause Analysis
-
+![Optimization & Root Cause Analysis](report/03_optimization_analysis.png)
 This page helps summarize the next optimization priorities:
 
 - top high-latency questions
